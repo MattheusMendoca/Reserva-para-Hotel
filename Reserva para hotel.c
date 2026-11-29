@@ -1,23 +1,38 @@
 #include <stdio.h>
 #include <locale.h>
 
+struct Quarto {
+            int numero;
+            int ocupado;
+            char nomeHospede[100];
+            char cpf[15];
+            int dias;
+        };
+
 int main () {
 
-    printf("Sistema de Reserva de Hotéis")
+    printf("Sistema de Reserva de Hotï¿½is")
 
-        int numero [TOTAL_QUARTOS];
-        int ocupado[TOTAL_QUARTOS];
-        char nomehospede [TOTAL_QUARTOS][100];
-        char cpf [TOTAL_QUARTOS][15];
-        int dias [TOTOAL_QUARTOS];
 
-        int opcao, c;
+        struct Quarto hotel [TOTAL_QUARTOS];
+        int opcao, c
 
         for (int i = 0; i < TOTAL_QUARTOS; i++) {
-        numero[i] = 101 + i;
-        ocupado[i] = 0;
-        strcpy(nomeHospede[i], "");
-        strcpy(cpf[i], "");
-        dias[i] = 0;
+        hotel[i].numero = 101 + i;
+        hotel[i].ocupado = 0;
+        hotel[i].nomeHospede[0] = '\0';
+        hotel[i].dias = 0;
     }
+
+    do {
+        printf("\n=== SISTEMA DE RESERVA DE HOTEL ===\n");
+        printf("1. Listar status dos quartos\n");
+        printf("2. Realizar reserva (Check-in)\n");
+        printf("3. Realizar Check-out\n");
+        printf("4. Buscar hospede por nome\n");
+        printf("0. Sair\n");
+        printf("Escolha uma opcao: ");
+    }
+
+printf("Teste")
 }
